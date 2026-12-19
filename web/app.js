@@ -689,7 +689,7 @@ async function bootstrap(){
     else {
       $('moreSamples').parentElement.hidden=true;
       $('examples').hidden=true;
-      if(!state.total)$('bankInfo').textContent='空图库 · 请先点击「新增图库图片」';
+      if(!state.total)$('bankInfo').textContent='空图库 · 先拖入物品图，勾选授权后加入图库';
     }
   }catch(e){$('bankInfo').textContent='服务连接异常，刷新以重试';failure(e)}
 }
