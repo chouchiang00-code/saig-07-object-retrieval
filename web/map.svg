@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="530" viewBox="0 0 920 530">
+<defs>
+<pattern id="tiles" width="130" height="92" patternUnits="userSpaceOnUse" patternTransform="rotate(-7)">
+<rect width="130" height="92" fill="#e9edeb"/>
+<path stroke="#dbe2df" stroke-width="1.4" fill="#e2e7e4" d="M8 7H61V29H27V49H8Z M69 7H122V44H69Z M8 61H45V85H8Z M55 61H93V85H55Z M101 54H122V85H101Z"/>
+<path fill="#cbdad0" d="M36 36H61V54H36Z"/>
+</pattern>
+<pattern id="trees" width="32" height="32" patternUnits="userSpaceOnUse"><rect width="32" height="32" fill="#cee4d5"/><circle cx="13" cy="15" r="6" fill="#bedbc5"/><circle cx="27" cy="24" r="4" fill="#bddac4"/></pattern>
+<g id="tree"><circle r="9" fill="#a2c6ac"/><circle cx="-2" cy="-2" r="7.5" fill="#b6d7be"/></g>
+<g id="roads" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M-15 136L175 120 645 97 952 46 M-25 452L211 381 494 393 689 378 820 348 M-53 306L208 258 721 223 959 150 M137 -33L176 135 210 386 216 557 M400 -19L418 100 448 389 489 556 M618 -40L646 111 685 377 724 554"/>
+</g>
+</defs>
+<rect width="920" height="530" fill="url(#tiles)"/>
+<path d="M0 0H143L164 111 0 126ZM0 312L159 281 198 377 0 429ZM448 273L653 246 675 364 460 383ZM209 147L396 134 411 230 220 242Z" fill="url(#trees)"/>
+<path fill="none" stroke="#f8faf5" stroke-width="5" d="M445 320Q501 304 553 319T680 337 M506 245L524 391 M245 114L275 240 374 124 M0 360L192 327M0 68L161 42 M117 0L23 135"/>
+<path d="M0 186L440 166M303 123L346 547M527 107L574 533M0 351L185 308M117 400L129 543M0 497L193 441M782 -25L816 195M728 427L809 394M256 258L266 379M0 239L189 208M540 0L559 97M706 152L734 377" fill="none" stroke="#fafbf9" stroke-width="8"/>
+<g transform="rotate(-7 312 339)">
+<rect x="237" y="286" width="171" height="79" rx="6" fill="#d4ded9"/>
+<path d="M252 312H391M252 334H391" stroke="#c5d2cc" stroke-width="13" stroke-linecap="round"/>
+<rect x="251" y="343" width="84" height="15" rx="3" fill="#bccfc4"/>
+</g>
+<g transform="rotate(-6 525 173)">
+<path d="M448 125H612V205H562V192H488V205H448Z" fill="#d0dad5" stroke="#c2d0c9" stroke-width="2"/>
+<rect x="467" y="138" width="125" height="41" fill="#dee6e1"/>
+<path d="M478 143V173 M494 143V173 M510 143V173 M526 143V173 M542 143V173 M558 143V173 M574 143V173" stroke="#becdc5" stroke-width="7"/>
+</g>
+<path d="M217 63H397M210 76H400" stroke="#bdc9c0" stroke-width="4" stroke-dasharray="5 4"/>
+<path d="M210 71H397" stroke="#d2dbd5" stroke-width="13"/>
+<use href="#roads" stroke="#d1ddd6" stroke-width="29"/>
+<use href="#roads" stroke="#fdfefa" stroke-width="24"/>
+<use href="#roads" stroke="#d1dbd5" stroke-width="1.9" stroke-dasharray="8 11"/>
+<path d="M914 10Q902 121 871 150T797 275Q763 446 604 543" fill="none" stroke="#e5f2ee" stroke-width="75"/>
+<path d="M920 -20Q904 115 858 166T795 276Q764 447 620 548" fill="none" stroke="#a6cedc" stroke-width="51"/>
+<path d="M980 110Q896 161 878 184Q861 213 840 307T792 453L738 540H930Z" fill="#c3e1e9"/>
+<path d="M931 -8Q915 119 868 170T809 279Q782 453 631 552" fill="none" stroke="#c3e1e9" stroke-width="52"/>
+<path d="M838 414L881 414 M864 427L906 427 M863 291L918 291 M827 474L890 474 M781 493L833 493" stroke="#aad4de" fill="none" stroke-linecap="round" stroke-width="4"/>
+<g fill="#fff" stroke="#b7c8bf" stroke-width="2"><path d="M776 188L920 138V166L783 215Z"/><path d="M699 384L808 345L818 372L721 407Z"/></g>
+<g><use href="#tree" x="225" y="196"/><use href="#tree" x="279" y="217"/><use href="#tree" x="367" y="154"/><use href="#tree" x="78" y="345"/><use href="#tree" x="121" y="358"/><use href="#tree" x="476" y="359"/><use href="#tree" x="525" y="353"/><use href="#tree" x="546" y="284"/><use href="#tree" x="616" y="308"/><use href="#tree" x="174" y="54"/></g>
+<g fill="#83958e" font-family="Microsoft YaHei UI,Microsoft YaHei,sans-serif" font-weight="500" font-size="16" text-anchor="middle">
+<text x="308" y="47">城际车站</text><text x="88" y="198">行人广场</text>
+<text x="345" y="202" fill="#648f77">小游园</text><text x="561" y="122">展览馆</text>
+<text x="304" y="334">邻里中心</text><text x="333" y="464">青石里</text><text x="537" y="456">文创街区</text>
+<text x="573" y="345" fill="#618976">江滨绿地</text><text x="854" y="371" fill="#5995a4" transform="rotate(-68 854 371)" font-size="19" letter-spacing="8">清水河</text>
+<text x="319" y="256" transform="rotate(-4 319 256)" letter-spacing="6">梧桐路</text>
+<text x="436" y="188" transform="rotate(84 436 188)" letter-spacing="6">东街</text>
+<text x="501" y="397" transform="rotate(-4 501 397)" letter-spacing="7">长兴路</text>
+<text x="657" y="186" transform="rotate(81 657 186)" letter-spacing="6">沿江路</text>
+</g>
+<g transform="translate(875 41)"><circle r="25" fill="#fbfcfb" stroke="#d5ded9"/><path d="M0 -9L-8 16 0 10 8 16Z" fill="#44695c"/><text x="0" y="-11" font-size="12" font-weight="bold" text-anchor="middle" font-family="Arial" fill="#44695c">N</text></g>
+</svg>

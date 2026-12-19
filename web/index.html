@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>轨迹溯源 · 四点位外观检索 · 公开源码版</title>
+<link rel="stylesheet" href="/style.css"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script defer src="/app.js"></script>
+</head>
+<body class="atlas ux-07 ux-m" data-edition="m07" data-interface="2.0">
+<div class="ux-rail" aria-label="工作台">
+      <div class="ux-logo"><span><svg aria-hidden="true" class="ux-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6M9 12l3-3 3 3-3 3-3-3Z"/></svg></span><b>SAIG</b></div>
+      <nav aria-label="主导航"><button id="uxHome" class="active" aria-current="page"><svg aria-hidden="true" class="ux-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm12 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM9 6h8.5a3 3 0 0 1 0 6h-11a3 3 0 0 0 0 6H15"/></svg><span class="ux-label">外观检索</span></button><button id="history"><svg aria-hidden="true" class="ux-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11a9 9 0 1 1 2.8 7.5M3 5v6h6m3-4v5l3.5 2"/></svg><span class="ux-label">历史记录</span></button><button id="benchmark"><svg aria-hidden="true" class="ux-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v16a1 1 0 0 0 1 1h16M9 15V9m5 6V5m5 10v-4"/></svg><span class="ux-label">自测证据</span></button></nav>
+      <button type="button" class="ux-guide" id="uxGuide" aria-label="使用帮助与快捷键" title="使用帮助与快捷键 (?)" aria-haspopup="dialog"><svg aria-hidden="true" class="ux-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0Zm-13-3a3 3 0 1 1 4.7 2.5c-1.4.9-1.7 1.1-1.7 2.5m0 3v.2"/></svg><span>使用帮助</span></button>
+    </div>
+    <header class="ux-head"><div class="ux-top">
+      <div class="ux-title"><span class="ux-code" aria-label="订单 07">07</span><strong>轨迹溯源</strong><span class="ux-subtitle">四点位外观检索</span><span class="ux-ed" title="程序版本 1.2.0 · 界面 2.0"><svg aria-hidden="true" class="ux-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9 8 4h8l4 5-8 11ZM4 9h16M12 4 9 9l3 11 3-11Z"/></svg>公开源码版</span></div>
+      <div class="ux-controls"><button id="health" class="status" title="查看模型和索引"><i></i>本机离线</button><button id="export" class="outline" data-icon="download" disabled>脱敏导出</button><button type="button" id="uxFocus" title="切换专注视图 (F)" aria-pressed="false"><svg aria-hidden="true" class="ux-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V4a1 1 0 0 1 1-1h5m6 0h5a1 1 0 0 1 1 1v5m0 6v5a1 1 0 0 1-1 1h-5m-6 0H4a1 1 0 0 1-1-1v-5"/></svg><svg aria-hidden="true" class="ux-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v6H3m18 0h-6V3M9 21v-6H3m18 0h-6v6"/></svg><span>专注</span></button></div>
+    </div></header>
+<main>
+  <div class="notice"><span data-icon="shield">仅供导师席人工复核，禁用真实监控与外部人员图。相似外观不能证明身份。</span><span id="bankInfo">正在连接本机…</span></div>
+  <div class="workspace">
+    <section class="left panel">
+      <div class="panelTitle"><h2 class="ux-ctitle"><svg aria-hidden="true" class="ux-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10.5a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5L21 21"/></svg>查询线索</h2><button id="clear" class="plain" data-icon="trash">清空</button></div>
+      <div id="drop" tabindex="0" aria-label="拖入合规物品图，或在图片上拖动框选"><span id="placeholder">拖入物品图片</span>
+        <div id="surface" hidden><img id="source" alt="待检图片" draggable="false"><div id="box"></div></div>
+      </div>
+      <div class="smallRow"><span id="cropHint">拖动框选物品</span><button id="reset" class="link" data-icon="reset">复位选框</button></div>
+      <input type="file" id="file" hidden accept="image/jpeg,image/png,image/webp">
+      <button id="choose" class="wide outline" data-icon="image">换图或拖入新图</button>
+      <div class="samplesTitle"><span>合成样例</span><button id="moreSamples" class="plain">全部 9 张 ›</button></div>
+      <div id="examples" class="examples"></div>
+      <label id="permission" hidden><input type="checkbox" id="agree">仅含获准使用的物品图，无人脸、人员或监控内容</label>
+      <div class="settings">
+        <div class="smallRow"><label for="threshold">相似度下限</label><span class="thresholdControl"><button id="autoThreshold" class="link" title="恢复按影像特征选择下限">自动</button><output id="minVal">82%</output></span></div>
+        <input id="threshold" type="range" min="40" max="100" step="1" value="82">
+        <div class="smallRow smallMuted"><span>更宽松</span><span>更严格</span></div>
+      </div>
+      <button id="run" class="wide primary" data-icon="search" disabled>检索四点位</button>
+      <button id="add" class="wide muted" data-icon="plus">新增图库图片</button>
+      <div class="modelFooter"><span>Chinese-CLIP · INT8</span><button id="encoding" class="link" disabled>本次推理 ↗</button></div>
+    </section>
+    <div class="mid">
+      <section class="mapPanel panel">
+        <div class="panelTitle"><h2 class="ux-ctitle"><svg aria-hidden="true" class="ux-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm12 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM9 6h8.5a3 3 0 0 1 0 6h-11a3 3 0 0 0 0 6H15"/></svg>街区平面图</h2><span class="tag">模拟点位与时间</span>
+          <div id="switch" class="switch"><button id="working" class="on">筛选路线</button><button id="original">原始候选</button><button id="confirmed">仅已确认</button></div>
+        </div>
+        <div class="mapFrame">
+          <div class="map" id="map">
+            <img src="/map.svg" id="plan" alt="虚构街区平面图，A 北站口、B 书店街、C 滨河廊、D 西广场">
+            <svg id="routes" viewBox="0 0 920 530" xmlns="http://www.w3.org/2000/svg"></svg>
+            <div id="markers"></div>
+          </div>
+          <div class="mapTitle" id="stepLabel">连线只表示时间先后</div><div class="legend"><span class="leg pending">待复核</span><span class="leg verified">已确认</span><span class="leg absent">无记录</span></div>
+        </div>
+        <div class="mapFooter"><span id="coverage">尚未检索</span><div class="tour" aria-label="按模拟时间逐张查看"><button id="prevStep" disabled aria-label="上一时刻">‹</button><button id="play" disabled>按时回看</button><button id="nextStep" disabled aria-label="下一时刻">›</button></div></div>
+      </section>
+      <section class="timeline panel">
+        <div class="panelTitle"><h2 class="ux-ctitle"><svg aria-hidden="true" class="ux-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11a9 9 0 1 1 2.8 7.5M3 5v6h6m3-4v5l3.5 2"/></svg>时间轴</h2><span id="timeDesc" class="light">按模拟时间排序</span><button id="undoAll" class="link" disabled data-icon="reset">恢复自动结果</button></div>
+        <div id="timeline"></div>
+        <div id="unknown" hidden></div>
+        <div class="timelineFooter"><span id="chosenInfo" aria-live="polite">点击点位、箭头或时间卡查看图片</span><span id="tz">UTC+8</span></div>
+      </section>
+    </div>
+    <section class="right panel">
+      <div class="panelTitle"><h2 class="ux-ctitle"><svg aria-hidden="true" class="ux-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7.5 12 2l10 5.5L12 13 2 7.5ZM2 12l10 5.5L22 12M2 16.5 12 22l10-5.5"/></svg>相似候选</h2><span id="matchCount" class="count">0</span><button id="latency" class="link" disabled>耗时明细</button></div>
+      <div class="rankingHead"><span id="sortHint">按相似度从高到低</span><button id="supplement" class="link" hidden>补查</button><button id="extra" disabled class="link">查找漏图</button></div>
+      <button id="summary" class="tri" hidden aria-label="查看候选分层规则"></button>
+      <div id="feedback" class="feedback" hidden>
+        <div class="feedbackTitle">
+          <button id="feedbackHelp" type="button" class="link" aria-label="查看复核排序说明">待核图排序　ⓘ</button>
+          <button id="resetOrder" type="button" class="link" disabled>恢复原序</button>
+        </div>
+        <div class="feedbackModes" role="group" aria-label="参考人工复核结果调整待核图顺序">
+          <button data-order="positive" aria-pressed="false" type="button">参考确认</button>
+          <button data-order="negative" aria-pressed="false" type="button">参考排除</button>
+          <button data-order="both" aria-pressed="false" type="button">综合参考</button>
+        </div>
+        <p id="orderNote" aria-live="polite"></p>
+      </div>
+      <div id="list" tabindex="0"></div>
+      <div class="listFooter"><span id="auditInfo">未开始复核</span><button class="link" id="inspect" disabled>查看大图 ↗</button></div>
+    </section>
+  </div>
+</main>
+<div id="flash" role="status" aria-live="polite" hidden></div>
+<dialog id="dialog"><div class="dialogTitle"><h2 id="dialogTitle"></h2><button id="close" aria-label="关闭" data-icon="close"></button></div><div id="dialogBody"></div></dialog>
+<dialog id="uxHelp" aria-labelledby="uxHelpName"><div class="ux-help-head"><h2 id="uxHelpName">使用帮助</h2><button id="uxClose" type="button" aria-label="关闭使用帮助" autofocus><svg aria-hidden="true" class="ux-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+    <div class="ux-help-body"><div class="ux-help-product">SAIG · 07　四点位外观检索　公开源码版 1.2.0</div>
+    <ol><li>请先新增图库图片，再导入已获授权的物品查询图。拖动框选目标后，设置相似度下限。</li><li>点击「检索四点位」，选择候选图、地图上的点位或时间卡，对照原始图片。</li><li>逐张确认或排除。筛选结果可与原始候选对照，脱敏导出保留人工判断。</li></ol><div class="ux-tips"><strong>公开源码版工具</strong>补查可找回候选外的图片。对候选作出判断后，可按确认或排除反馈排序。时间轴支持按时回看，地图可切换到仅已确认。</div>
+    <h3>快捷键</h3><div class="ux-keys"><div><span>打开本机图片</span><kbd>O</kbd></div><div><span>切换专注视图</span><kbd>F</kbd></div><div><span>退出专注视图</span><kbd>Esc</kbd></div><div><span>使用帮助</span><kbd>?</kbd></div></div><p class="ux-limit"><svg aria-hidden="true" class="ux-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 4 9 8 11 4-2 8-6 8-11V5L12 2Zm-4 9 3 3 5-5"/></svg>仅限授权物品图，禁止使用监控或人员图。相似外观不能证明身份。</p></div></dialog>
+</body>
+</html>

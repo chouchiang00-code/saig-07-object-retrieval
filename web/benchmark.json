@@ -1,0 +1,165 @@
+{
+  "hits": 36,
+  "targets": 36,
+  "returned": 52,
+  "points": [
+    {
+      "point": "A",
+      "hits": 9,
+      "targets": 9,
+      "false": 3
+    },
+    {
+      "point": "B",
+      "hits": 9,
+      "targets": 9,
+      "false": 4
+    },
+    {
+      "point": "C",
+      "hits": 9,
+      "targets": 9,
+      "false": 4
+    },
+    {
+      "point": "D",
+      "hits": 9,
+      "targets": 9,
+      "false": 5
+    }
+  ],
+  "groups": [
+    {
+      "label": "ABO 多视角",
+      "hits": 12,
+      "targets": 12,
+      "returned": 28
+    },
+    {
+      "label": "合成拉杆箱",
+      "hits": 16,
+      "targets": 16,
+      "returned": 16
+    },
+    {
+      "label": "合成衣装",
+      "hits": 8,
+      "targets": 8,
+      "returned": 8
+    }
+  ],
+  "max_ms": 111.3,
+  "ordered": 9,
+  "clean_route": 6,
+  "challenge": {
+    "hits": 30,
+    "targets": 30,
+    "returned": 33,
+    "positive_returned": 33,
+    "points": [
+      {
+        "point": "A",
+        "targets": 8,
+        "hits": 8,
+        "false": 2
+      },
+      {
+        "point": "B",
+        "targets": 7,
+        "hits": 7,
+        "false": 0
+      },
+      {
+        "point": "C",
+        "targets": 7,
+        "hits": 7,
+        "false": 0
+      },
+      {
+        "point": "D",
+        "targets": 8,
+        "hits": 8,
+        "false": 1
+      }
+    ],
+    "correct_empty": 3,
+    "negative_queries": 3,
+    "clean_route": 6,
+    "positive_queries": 7,
+    "ordered": 7,
+    "complete_points": 7,
+    "max_ms": 110.6,
+    "min_ms": 70.2,
+    "index_wall_ms": 2031.055
+  },
+  "v120": {
+    "version": "1.2.0",
+    "test": "full",
+    "provider": "CPUExecutionProvider",
+    "sha": "a2c2849329eafb24100acec5a9421a39f8cb445296444c5c98855b69e5e7a751",
+    "gallery": 80,
+    "query": 20,
+    "total": {
+      "all": {
+        "found": 65,
+        "total": 80,
+        "wrong": 59,
+        "recall": 0.8125,
+        "precision": 0.5242,
+        "perfect": 4
+      },
+      "priority": {
+        "found": 38,
+        "total": 80,
+        "wrong": 3,
+        "recall": 0.475,
+        "precision": 0.9268,
+        "perfect": 5
+      },
+      "with_extra": {
+        "found": 75,
+        "total": 80,
+        "wrong": 107,
+        "recall": 0.9375,
+        "precision": 0.4121,
+        "perfect": 1
+      }
+    },
+    "max_http_ms": 209.88
+  },
+  "swap": {
+    "version": "1.2.0",
+    "test": "swap",
+    "provider": "CPUExecutionProvider",
+    "sha": "a2c2849329eafb24100acec5a9421a39f8cb445296444c5c98855b69e5e7a751",
+    "gallery": 80,
+    "query": 20,
+    "total": {
+      "all": {
+        "found": 58,
+        "total": 80,
+        "wrong": 53,
+        "recall": 0.725,
+        "precision": 0.5225,
+        "perfect": 3
+      },
+      "priority": {
+        "found": 37,
+        "total": 80,
+        "wrong": 8,
+        "recall": 0.4625,
+        "precision": 0.8222,
+        "perfect": 4
+      },
+      "with_extra": {
+        "found": 71,
+        "total": 80,
+        "wrong": 91,
+        "recall": 0.8875,
+        "precision": 0.4383,
+        "perfect": 2
+      }
+    },
+    "max_http_ms": 199.13
+  }
+}

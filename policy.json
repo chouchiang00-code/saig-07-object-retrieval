@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "weight": 0.25,
+  "texture": 0.15,
+  "power": 5,
+  "threshold": 0.82,
+  "gap": 0.12,
+  "limit": 10,
+  "dark_mass": 0.45,
+  "dark": {
+    "weight": 0.18,
+    "texture": 0.0,
+    "power": 1,
+    "threshold": 0.72,
+    "gap": 0.14,
+    "limit": 10
+  }
+}
