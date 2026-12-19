@@ -62,3 +62,19 @@ cache/
 *.avi
 
 samples/
+
+# SQLite state, private inputs and local configuration
+*.db
+*.db-*
+*.db3
+*.wal
+*.journal
+*.p12
+*.dpapi
+.env
+.env.*
+!.env.example
+.local/
+.runtime/
+node_modules/
+*.pyc
